@@ -21,7 +21,7 @@ title: Mimikatz Execution
 id: c5edb33a-93ad-4fb0-8957-215267887804
 status: experimental
 description: |
-    Wykrywa uruchomienie Mimikatz na podstawie danych pliku (nazwa pliku, opis
+    Wykrywa uruchomienie Mimikatz na podstawie danych pliku (nazwa pliku, opis)
     lub typowej dla Mimikatz składni modułów (moduł::polecenie) w wierszu poleceń.
     Działa na podstawie Sysmon ID 1 oraz na zdarzeniu event ID 4688 "A new process had been created"
 references:
@@ -224,4 +224,5 @@ CIM (Common Information Model) ma ograniczoną listę pól dla `process_creation
 `sigma check` sprawdza składnię i dobre praktyki (np. poprawność tagów MITRE), ale nie to, czy reguła da się skonwertować do konkretnego SIEM-a. Konwersja zależy od **pipeline'u i backendu** - każdy z nich obsługuje inny zestaw pól. Reguła pisana "pod wiele backendów" powinna używać pól wspólnych (`OriginalFileName`, `Image`, `CommandLine`), a metadane specyficzne dla Sysmona (`Product`, `Description`) lepiej zostawić do osobnej wersji pod Sysmon. Dodatkowo: jedna zepsuta wtyczka potrafi zablokować całe `sigma`, więc nowe backendy warto instalować pojedynczo i po każdym sprawdzać `sigma list targets`.
 
 ## Finalna reguła w VS Code
-<img width="1127" height="926" alt="Zrzut ekranu (1669)" src="https://github.com/user-attachments/assets/3e056a64-e96c-4a71-bda4-94ccf0d67f47" />
+<img width="1128" height="971" alt="Zrzut ekranu (1670)" src="https://github.com/user-attachments/assets/9acb9b11-7ac0-4205-a2eb-b559ee19b13c" />
+
